@@ -11,3 +11,6 @@
 - It can be attached, detached, or a conversion
 - Requires an access path from the street.
 - Can be constructed on a block over 300 sq metres
+
+### Reference
+https://www.gardenstudios.com.au/news-and-tips/small-second-home-in-victoria/
